@@ -84,7 +84,7 @@
     "remark-html": "^5.0.1",
     "remark-react": "^4.0.1",
     "request": "^2.79.0",
-    "rollup": "^0.66.2",
+    "rollup": "^2.80.0",
     "rollup-plugin-buble": "^0.18.0",
     "rollup-plugin-commonjs": "^9.1.6",
     "rollup-plugin-json": "^2.3.0",
